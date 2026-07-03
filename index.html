@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>QuickFAQ — FAQ Accordion Widget</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="faq-panel" aria-labelledby="faq-title">
+        <div class="faq-header">
+          <div>
+            <p class="eyebrow">Help center</p>
+            <h1 id="faq-title">
+              Frequently asked questions for digital services
+            </h1>
+            <p class="intro">
+              Explore answers from product strategy to engineering support,
+              designed for agencies, startups, and product teams.
+            </p>
+          </div>
+          <div class="control-row">
+            <label class="search-label" for="faq-search">Search FAQs</label>
+            <div class="search-wrapper">
+              <input
+                id="faq-search"
+                type="search"
+                placeholder="Search questions"
+                aria-describedby="search-hint"
+              />
+              <span class="search-hint" id="search-hint"
+                >Filter FAQ items in real time.</span
+              >
+            </div>
+            <div class="button-group">
+              <button id="expand-all" type="button">Expand All</button>
+              <button id="collapse-all" type="button">Collapse All</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="faq-list" class="faq-list" role="list">
+          <!-- FAQ items injected by script -->
+        </div>
+
+        <div
+          class="empty-state hidden"
+          id="empty-state"
+          role="status"
+          aria-live="polite"
+        >
+          <p>
+            No FAQs match your search. Try different keywords or clear the
+            field.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
