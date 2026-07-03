@@ -1,0 +1,1 @@
+# QuickFAQ-FAQ-Accordion-Widget
